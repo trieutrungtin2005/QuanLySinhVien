@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{241239A6-E5F5-4827-8DD0-9BA4EAF4375A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>DoAnCoSo1</RootNamespace>
+    <AssemblyName>DoAnCoSo1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\FrmBC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmBC.Designer.cs">
+      <DependentUpon>FrmBC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmMainAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmMainAdmin.Designer.cs">
+      <DependentUpon>FrmMainAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQLD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQLD.Designer.cs">
+      <DependentUpon>FrmQLD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQLHP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQLHP.Designer.cs">
+      <DependentUpon>FrmQLHP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQLK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQLK.Designer.cs">
+      <DependentUpon>FrmQLK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQLL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQLL.Designer.cs">
+      <DependentUpon>FrmQLL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQLMH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQLMH.Designer.cs">
+      <DependentUpon>FrmQLMH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQLSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQLSV.Designer.cs">
+      <DependentUpon>FrmQLSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmTKB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmTKB.Designer.cs">
+      <DependentUpon>FrmTKB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmTongQuan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmTongQuan.Designer.cs">
+      <DependentUpon>FrmTongQuan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DuLieu.cs">
+      <DependentUpon>DuLieu.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DuLieu.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DuLieu.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLogin.Designer.cs">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SinhVien\FrmHP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmHP.Designer.cs">
+      <DependentUpon>FrmHP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmMainSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmMainSV.Designer.cs">
+      <DependentUpon>FrmMainSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmTKB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmTKB.Designer.cs">
+      <DependentUpon>FrmTKB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmTongQuanSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmTongQuanSV.Designer.cs">
+      <DependentUpon>FrmTongQuanSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmTTSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmTTSV.Designer.cs">
+      <DependentUpon>FrmTTSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmXemDiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmXemDiem.Designer.cs">
+      <DependentUpon>FrmXemDiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <EmbeddedResource Include="Admin\FrmBC.resx">
+      <DependentUpon>FrmBC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmMainAdmin.resx">
+      <DependentUpon>FrmMainAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQLD.resx">
+      <DependentUpon>FrmQLD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQLHP.resx">
+      <DependentUpon>FrmQLHP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQLK.resx">
+      <DependentUpon>FrmQLK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQLL.resx">
+      <DependentUpon>FrmQLL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQLMH.resx">
+      <DependentUpon>FrmQLMH.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQLSV.resx">
+      <DependentUpon>FrmQLSV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmTKB.resx">
+      <DependentUpon>FrmTKB.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmTongQuan.resx">
+      <DependentUpon>FrmTongQuan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\rptInDiem.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\rptSVTheoKhoa.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\rptSVTheoLop.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLogin.resx">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="SinhVien\FrmHP.resx">
+      <DependentUpon>FrmHP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmMainSV.resx">
+      <DependentUpon>FrmMainSV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmTKB.resx">
+      <DependentUpon>FrmTKB.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmTongQuanSV.resx">
+      <DependentUpon>FrmTongQuanSV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmTTSV.resx">
+      <DependentUpon>FrmTTSV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmXemDiem.resx">
+      <DependentUpon>FrmXemDiem.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="DuLieu.xsc">
+      <DependentUpon>DuLieu.xsd</DependentUpon>
+    </None>
+    <None Include="DuLieu.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DuLieu.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DuLieu.xss">
+      <DependentUpon>DuLieu.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
